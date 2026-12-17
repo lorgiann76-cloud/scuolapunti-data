@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {"sourceId": "MIM_DM89_2024", "type": "NORMATIVA", "title": "D.M. 21 maggio 2024, n. 89 e Allegato A (tabelle A/1-A/6)", "url": "https://www.mim.gov.it/documents/20182/8347946/m_pi.AOOGABMI.Registro%2BDecreti%28R%29.0000089.21-05-2024.pdf/a7cd4127-a066-b948-8fe8-750e8574b73d?t=1716819371352&version=1.0", "verifiedAt": "2026-12-17", "notes": "Testo letto integralmente: art. 2 (requisiti), Allegato A avvertenze A-L, tabelle A/1 e A/5, note (1)-(8)."},
+    {"sourceId": "ACCREDIA_DIGCOMP", "type": "ENTE", "title": "Accredia - Certificazione competenze digitali", "url": "https://www.accredia.it/certificazione-competenze-digitale/", "verifiedAt": "2026-12-17", "notes": "Ente unico di accreditamento: la CIAD deve essere rilasciata da ente accreditato e registrata (Avvertenza K)."},
+    {"sourceId": "ACCREDIA_DB", "type": "BANCA_DATI", "title": "Accredia - Banca dati certificazioni digitali", "url": "https://services.accredia.it/fpsearch/accredia_digcomp_remote.jsp?ID_LINK=2819&area=310", "verifiedAt": "2026-12-17", "notes": "Verificare qui la registrazione della certificazione."},
+    {"sourceId": "MIM_HOME", "type": "ISTITUZIONALE", "title": "Ministero dell'Istruzione e del Merito", "url": "https://www.mim.gov.it/", "verifiedAt": "2026-12-17", "notes": "Sito istituzionale per successive disposizioni."},
+    {"sourceId": "CLASSI_19", "type": "NORMATIVA", "title": "D.P.R. 19/2016 - Classi di concorso", "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2016-02-22&atto.codiceRedazionale=16G00026&elenco30giorni=false", "verifiedAt": "2026-12-17", "notes": "Tabelle A e B: titoli di accesso e insegnamenti di docenti e ITP."},
+    {"sourceId": "CLASSI_259", "type": "NORMATIVA", "title": "D.M. 259/2017 - Classi di concorso", "url": "https://www.mim.gov.it/-/d-m-n-259-del-9-maggio-2017", "verifiedAt": "2026-12-17", "notes": "Modifica le classi di Tabella A e 12 classi ITP di Tabella B."},
+    {"sourceId": "CLASSI_221", "type": "NORMATIVA", "title": "D.M. 221/2023 - Classi di concorso", "url": "https://www.mim.gov.it/-/decreto-ministeriale-n-221-del-20-novembre-2023", "verifiedAt": "2026-12-17", "notes": "Requisiti di A-26 e A-28."},
+    {"sourceId": "CLASSI_255", "type": "NORMATIVA", "title": "D.M. 255/2023 - Classi di concorso", "url": "https://www.mim.gov.it/-/decreto-ministeriale-n-255-del-22-dicembre-2023", "verifiedAt": "2026-12-17", "notes": "Ridefinisce A-01, A-12, A-20, A-22, A-27, A-30, A-48, A-53, A-70, A-71."}
+  ]
+}

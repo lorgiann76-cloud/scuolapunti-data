@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "versionCode": 7,
+  "versionName": "0.6.0-beta",
+  "changelog": [
+    "Smart Course Finder: confronto prezzi/punti/durata, pacchetti, offerte scadute e prezzi da aggiornare."
+  ],
+  "url": "",
+  "channel": "direct"
+}

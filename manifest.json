@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 7,
+  "rulesVersion": "2.1.0",
+  "catalogVersion": "1.4.0",
+  "publishedAt": "2026-12-17T20:15:37Z",
+  "minAppVersionCode": 7,
+  "files": [
+    {
+      "name": "rules_ata_2024_2027.json",
+      "path": "rules_ata_2024_2027.json",
+      "size": 267457,
+      "sha256": "da48ecaf3d53a3bf2604decd1d975863839ad1e50164892682b983efd0e807a8"
+    },
+    {
+      "name": "courses_catalog.json",
+      "path": "courses_catalog.json",
+      "size": 41262,
+      "sha256": "70182f59099dab94b60255085edb5f739c5bbbdfefc455169797313b961bea5f"
+    },
+    {
+      "name": "sources.json",
+      "path": "sources.json",
+      "size": 2571,
+      "sha256": "f0af0fccf2a0d3295add4aa24098a9e0f6547c6fb7e4c87a3219b5faf0800145"
+    },
+    {
+      "name": "latest_app.json",
+      "path": "latest_app.json",
+      "size": 242,
+      "sha256": "e9f03e1fd04ff33244d00471cb240f1a2c6ade515677e38406f5c7b0e37447f7"
+    },
+    {
+      "name": "classi_concorso.json",
+      "path": "classi_concorso.json",
+      "size": 295029,
+      "sha256": "87abcf9c4cf1f4873dacd3e3c21d0a7f716b797c45c1924af8bc0b269fbd2ba0"
+    },
+    {
+      "name": "at_labs.json",
+      "path": "at_labs.json",
+      "size": 95021,
+      "sha256": "d7bbb93fe2afd2604ed656ed511d4c78ad26b62d3169f532214159b3b4dc1437"
+    }
+  ]
+}
